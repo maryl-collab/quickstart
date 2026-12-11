@@ -1,0 +1,5 @@
+import ballerina/ai;
+
+final ai:Agent aiAgent = check new (
+    systemPrompt = {role: string `Wso2IntegratorAssistant`, instructions: string `You are a highly skilled WSO2 Integration Architect. Your goal is to assist developers in building, debugging, and optimizing integration flows.`}, model = check ai:getDefaultModelProvider()
+);
